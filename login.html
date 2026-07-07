@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in — Stanguard &amp; Sailors</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Stanguard <span class="amp">&amp;</span> Sailors</a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="main-nav">
+        <a href="signals.html">Signals</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="signup.html">Open account</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="auth-wrap">
+    <div class="container">
+      <form id="login-form" class="form-card">
+        <h1>Log in</h1>
+        <p class="form-sub">Access your Stanguard &amp; Sailors client dashboard.</p>
+        <div class="form-error"></div>
+        <div class="field">
+          <label for="li-email">Email address</label>
+          <input id="li-email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="li-pass">Password</label>
+          <input id="li-pass" type="password" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Log in</button>
+        <div class="auth-switch">Don't have an account? <a href="signup.html">Open account</a></div>
+      </form>
+      <p class="demo-note">
+        Demo accounts:<br>
+        Client — <strong>demo@stanguard.com</strong> / <strong>Demo1234</strong><br>
+        Admin — <strong>admin@stanguard.com</strong> / <strong>Admin1234</strong><br>
+        Affiliate — <strong>partner@stanguard.com</strong> / <strong>Partner123</strong>
+      </p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer" style="border-top:0; padding-top:0;">
+        © <span data-year></span> Stanguard &amp; Sailors. Trading cryptocurrencies involves a high risk of capital loss. Signals are provided for informational and educational purposes only and do not constitute investment advice.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

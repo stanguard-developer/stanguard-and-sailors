@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signals — Stanguard &amp; Sailors</title>
+  <meta name="description" content="How Stanguard & Sailors trading signals work: methodology, signal format and risk management rules.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <div class="utility-bar">
+    <div class="container">
+      <span>Trading cryptocurrencies involves significant risk and may result in the loss of your entire invested capital.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Stanguard <span class="amp">&amp;</span> Sailors</a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="main-nav">
+        <a href="signals.html" class="active">Signals</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="login-link" href="login.html" data-app="app/dashboard.html">Log in</a>
+        <a class="btn btn-primary signup-btn" href="signup.html" data-app="app/dashboard.html">Open account</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Our offering</span>
+      <h1>Trading signals</h1>
+      <p>Precise, fully documented signals for five crypto pairs — published only when our strategy criteria are met.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:start; gap:64px;">
+        <div class="prose">
+          <h2>What every signal includes</h2>
+          <p>Each signal published in the client dashboard contains everything you need to execute the trade yourself:</p>
+          <ul>
+            <li><strong>Pair and direction</strong> — long or short on BTC, ETH, SOL, XRP or HYPE (USDT pairs).</li>
+            <li><strong>Entry price</strong> — the level at which we open the position.</li>
+            <li><strong>Stop loss</strong> — the level at which a losing position is closed, unconditionally.</li>
+            <li><strong>Take profit</strong> — the target level for taking gains.</li>
+            <li><strong>Risk-to-reward ratio</strong> — we only publish signals with a favourable ratio.</li>
+          </ul>
+          <h2>Risk management rules</h2>
+          <p>We recommend committing a fixed percentage of your capital to each trade (20% by default, configurable in the dashboard settings). This way a single loss never knocks you out of the market, and the statistics in your dashboard reflect the real impact of every decision on your capital.</p>
+          <p>We never average down losing positions and never publish signals without a defined stop loss.</p>
+          <a class="link-arrow" href="pricing.html">See access plans</a>
+        </div>
+        <div>
+          <div class="signal-demo" style="margin-bottom:24px;">
+            <div class="sd-head">
+              <span class="sd-pair">ETH/USDT</span>
+              <span class="tag tag-long">Long</span>
+            </div>
+            <table>
+              <tr><td>Entry</td><td>5,640</td></tr>
+              <tr><td>Take profit</td><td>6,010</td></tr>
+              <tr><td>Stop loss</td><td>5,460</td></tr>
+              <tr><td>Risk / reward</td><td>1 : 2.1</td></tr>
+              <tr><td>Status</td><td><span class="tag tag-active">Active</span></td></tr>
+            </table>
+          </div>
+          <div class="signal-demo">
+            <div class="sd-head">
+              <span class="sd-pair">HYPE/USDT</span>
+              <span class="tag tag-short">Short</span>
+            </div>
+            <table>
+              <tr><td>Entry</td><td>51.30</td></tr>
+              <tr><td>Take profit</td><td>46.90</td></tr>
+              <tr><td>Stop loss</td><td>53.80</td></tr>
+              <tr><td>Result</td><td style="color:#1e7b3c;">+8.6%</td></tr>
+              <tr><td>Status</td><td><span class="tag tag-closed">Closed</span></td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Markets</span>
+        <h2>Supported pairs</h2>
+      </div>
+      <table class="table-plain">
+        <thead>
+          <tr><th>Pair</th><th>Asset</th><th>Signal types</th><th>Frequency</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>BTC/USDT</strong></td><td>Bitcoin</td><td>Long / Short</td><td>approx. 8–10 signals per quarter</td></tr>
+          <tr><td><strong>ETH/USDT</strong></td><td>Ethereum</td><td>Long / Short</td><td>approx. 6–8 signals per quarter</td></tr>
+          <tr><td><strong>SOL/USDT</strong></td><td>Solana</td><td>Long / Short</td><td>approx. 6–8 signals per quarter</td></tr>
+          <tr><td><strong>XRP/USDT</strong></td><td>XRP (Ripple)</td><td>Long / Short</td><td>approx. 5–7 signals per quarter</td></tr>
+          <tr><td><strong>HYPE/USDT</strong></td><td>Hyperliquid</td><td>Long / Short</td><td>approx. 4–6 signals per quarter</td></tr>
+        </tbody>
+      </table>
+      <p class="small muted" style="margin-top:16px;">Frequency depends on market conditions — we only publish signals when our strategy criteria are met.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <details class="faq-item">
+        <summary>Do I need an account with a specific exchange?</summary>
+        <div class="faq-body">No. You can execute the signals on any exchange or broker offering USDT pairs. We provide the price levels — trade execution is up to you.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How are my dashboard statistics calculated?</summary>
+        <div class="faq-body">After copying a trade, you mark it in the dashboard with the “I copied this trade” button. When the signal is closed, its percentage result is applied to your capital (according to your configured position size) and feeds your equity curve, win-rate statistics and maximum drawdown.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Do you guarantee profits?</summary>
+        <div class="faq-body">No — and be wary of anyone who does. We publish the complete history of our signals, including losers, and our methodology focuses on risk control, not promises.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How will I be notified about a new signal?</summary>
+        <div class="faq-body">New signals appear in the client dashboard. You can additionally enable e-mail and Telegram notifications in your account settings.</div>
+      </details>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready for disciplined trading?</h2>
+      <p>Open an account and see the full history of our signals.</p>
+      <a class="btn btn-primary btn-lg" href="signup.html">Open account</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-brand">Stanguard &amp; Sailors</span>
+          <p>Disciplined crypto trading signals. Transparency, risk management and verifiable results.</p>
+        </div>
+        <div>
+          <h4>Offering</h4>
+          <ul>
+            <li><a href="signals.html">Signals</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="app/dashboard.html">Client dashboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Account</h4>
+          <ul>
+            <li><a href="login.html">Log in</a></li>
+            <li><a href="signup.html">Open account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        © <span data-year></span> Stanguard &amp; Sailors. All rights reserved.<br><br>
+        Risk warning: trading cryptocurrencies involves a high level of risk and may result in the loss of your entire invested capital. Signals published by Stanguard &amp; Sailors are provided for informational and educational purposes only and do not constitute investment advice within the meaning of applicable regulations. Past performance is not indicative of future results. You make all investment decisions independently and at your own risk.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

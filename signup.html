@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open account — Stanguard &amp; Sailors</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Stanguard <span class="amp">&amp;</span> Sailors</a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="main-nav">
+        <a href="signals.html">Signals</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="login-link" href="login.html">Log in</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="auth-wrap">
+    <div class="container">
+      <form id="signup-form" class="form-card">
+        <h1>Open account</h1>
+        <p class="form-sub">A few fields and you're done — dashboard access is instant.</p>
+        <div class="form-error"></div>
+        <div class="field">
+          <label for="su-name">Full name</label>
+          <input id="su-name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="su-email">Email address</label>
+          <input id="su-email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="su-plan">Selected plan</label>
+          <select id="su-plan">
+            <option>Monthly Plan</option>
+            <option selected>Quarterly Plan</option>
+            <option>Annual Plan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="su-refcode">Referral code (optional)</label>
+          <input id="su-refcode" type="text" placeholder="e.g. SAILOR10" style="text-transform:uppercase;">
+          <div class="hint">If a partner referred you, enter their code here.</div>
+        </div>
+        <div class="field">
+          <label for="su-pass">Password</label>
+          <input id="su-pass" type="password" autocomplete="new-password" required>
+          <div class="hint">At least 8 characters.</div>
+        </div>
+        <div class="field">
+          <label for="su-pass2">Repeat password</label>
+          <input id="su-pass2" type="password" autocomplete="new-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Create account</button>
+        <div class="auth-switch">Already have an account? <a href="login.html">Log in</a></div>
+      </form>
+      <p class="demo-note">By creating an account you accept our terms of service and confirm that you understand the risks involved in cryptocurrency trading.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer" style="border-top:0; padding-top:0;">
+        © <span data-year></span> Stanguard &amp; Sailors. Trading cryptocurrencies involves a high risk of capital loss. Signals are provided for informational and educational purposes only and do not constitute investment advice.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
